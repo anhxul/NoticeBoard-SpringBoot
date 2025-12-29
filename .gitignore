@@ -31,3 +31,18 @@ build/
 
 ### VS Code ###
 .vscode/
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# H2 Database
+*.db
